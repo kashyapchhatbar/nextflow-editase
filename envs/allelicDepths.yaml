@@ -1,0 +1,13 @@
+name: cyvcf2
+channels:
+  - https://conda.anaconda.org/bioconda
+  - https://conda.anaconda.org/conda-forge
+dependencies:
+- python==3.10
+- pip
+- pip:
+  - cyvcf2
+  - pandas
+  - XlsxWriter
+  - seaborn
+  - typer
